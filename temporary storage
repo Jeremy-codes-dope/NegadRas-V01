@@ -1,0 +1,549 @@
+.nav-bar {
+    list-style-type: none;
+    margin: 0px;
+    padding: 0;
+    overflow: hidden;
+    background-color:rgb(44, 42, 42);
+    position: fixed;
+    top:10px;
+    right: 100px;
+    box-sizing: none;
+}
+li {
+    float: left;
+}
+li a {
+    display: block;
+    color: white;
+    text-align: center;
+    padding: 14px 16px;
+    text-decoration: none;
+}
+li a:hover:not(.active) {
+    background-color: orange;
+
+}
+.active {
+    background-color: black;
+}
+
+
+
+
+
+<li><a class="active" href="#home">Home</a></li>
+  <li><a href="#news">Groceries</a></li>
+  <li><a href="#contact">Electronics</a></li>
+  <li><a href="#contact">Outfits</a></li>
+  <li><a href="#contact">Constructions</a></li>
+  <li><a href="#contact">Furnitures</a></li>
+  <li><a href="#contact">HouseGoods</a></li>
+  <li><a href="#contact">SpecialPost</a></li>
+
+
+
+//nav elements
+<ul id="cats">
+   <?php getCats (); ?>
+
+</ul>
+<ul id="brands">
+  <?php getBrands (); ?>
+</ul>
+
+
+
+
+
+//register elements
+<div class="bmenu">
+    <button class="bmenubtn"></button>
+    <div class="bmenu-content">
+        <a href="signin">Sign in</a>
+        <a href="signup">Sign up</a>
+    </div>
+</div>
+
+
+//search item
+<form method="get" action="results.php" enctype="multipart/form data">
+  <input type="text" name="user_query" placeholder="Search..">
+  <button class="search"><img src="pics/searchicon.png"></button>
+</form>
+
+//header elements
+
+div class="header">
+    <img src="pics/img0.jpg" class="img0" alt="Ad picture">
+    <div class="imgtxt">
+    <h4 > bringing  The  market to your hands.<br>NegadRas</h4>
+    </div>
+</div>
+<p class="top"><a href="index.php" class="ha">ነጋድራስ</a>  </p>
+
+body {
+   font-family: MV Boli;
+   
+
+}
+
+		<section id="work">
+		<div class="content-box">
+			<div class="content-title">
+				<h3 class="text-center">WORK</h3>
+				<br><br>
+			</div>
+			<div class="container-fluid">
+				<div class="row no-gutters" id="cont">
+					<div class="col-5 col-md-6 pb-1 pb-md-2">
+						<div class="img-wrapper">
+							<a href="images/ny.jpg">
+								<img src="images/ny.jpg"class="img-responsive" alt="">
+							
+							</a>
+						</div>
+					</div>
+					
+					<div class="col-5 col-md-6 pb-1 pb-md-2">
+						<div class="img-wrapper">
+							<a href="images/la.jpg">
+								<img src="images/la.jpg"class="img-responsive" alt="">
+								
+							</a>
+						</div>
+					</div>
+					
+					<div class="col-5 col-md-6 pb-1 pb-md-2">
+						<div class="img-wrapper">
+							<a href="images/la.jpg">
+								<img src="images/la.jpg" class="img-responsive" alt="">
+								
+							</a>
+						</div>
+					</div>
+					
+					<div class="col-5 col-md-6 pb-1 pb-md-2">
+						<div class="img-wrapper">
+							<a href="images/ny.jpg">
+								<img src="images/ny.jpg" class="img-responsive" alt="">
+								
+							</a>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+</section>
+
+    .footer {
+    position: absolute;
+    top: 2000px;
+    width:100%;
+    height: 50px;
+    box-sizing: border-box;
+    background-color: #333;
+    color: white;
+    text-align: center;
+    margin-bottom: auto;
+
+}
+\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\
+/////////////////////////////////////////////////////////////////////
+/////////////////////////////////////////////////////////////////////////////7
+/////////////////////////////////////////////////////////////////////
+//////////////////////////////////////////////////////////////////
+the following is content from index.php
+
+
+
+
+
+
+<div class="collapse navbar-collapse" id="navbarSupportedContent">
+				<ul class="navbar-nav"><!--i have taken out mr-4 from the ul class name-->
+					<li class="nav-item active"><a class="nav-link" href="#features">home<span class="sr-only">(current)</span></a></li>
+				    <li class="nav-item"><a class="nav-link" href="#contact">contacts</a></li>
+					
+					
+ 				</ul>
+		 	</div>
+		</div>
+
+
+
+
+
+
+
+<section id="features">
+	<div class="content-title">
+		<h3 class="text-center">OUR LOGO</h3>
+		<br><br>
+	</div>
+	<div class="cont">
+		<img src="images/ny.jpg" class="make" alt="">
+		<div class="overlay"><div class="words">NEGADRAS
+			</div></div>
+	</div> 
+    <div class="container">
+      <div class="row">
+        <div class="col-4">
+          <div class="row">
+            <div class="col-2"><img class="rounded-circle" alt="Free Shipping" src="images/40X40.gif"></div>
+            <div class="col-lg-6 col-10 ml-1">
+              <h4 class="circled">Delivery Service upto your front door</h4>
+            </div>
+          </div>
+        </div>
+        <div class="col-4">
+          <div class="row">
+            <div class="col-2"><img class="rounded-circle" alt="Free Shipping" src="images/40X40.gif"></div>
+            <div class="col-lg-6 col-10 ml-1">
+              <h4 class="circled">Homemade Items</h4>
+            </div>
+          </div>
+        </div>
+        <div class="col-4">
+          <div class="row">
+            <div class="col-2"><img class="rounded-circle" alt="Free Shipping" src="images/40X40.gif"></div>
+            <div class="col-lg-6 col-10 ml-1">
+              <h4 class="circled">Afordable Prices</h4>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div> 
+	</section>
+
+
+<main id="contents" role="main">	
+		<br>
+	<hr>
+	<br>
+		<section id="about-us">
+			<div class="container">
+				<div class="row">
+					<div class="text-center">
+						<h3 id="">THE MARKET OF YOUR DREAMS</h3>
+						
+						<p class="lead" pb-5>
+							The place where you can buy and sell your own items from the comfort of your homes.
+						</p>
+						<br>
+						<br>
+						<br>
+						<div id="carouselServices" class="carousel slide">
+							<div class="carousel-inner">
+								<div class="carousel-item active">
+									<div class="row">
+										<div class="col-md-4 pb-1 pb-md-0 px-md-5">
+											<div class="text-dark pb-1">
+												<i class="fa fa-shield fa-5x"></i>
+											</div>
+											<h4  class="text-dark">FIND YOUR OWN BUYERS WITH A LITTLE HELP </h4>
+											<br>
+											<p class="text-secondary">sfhg bdjn jdfhghfu bdfjghdf jfdgjh dfgjjdh jhdfkgjhd dfhgjdh gmdfbiduf ,fdkmd ,dfmgdo. kfdmdf.dfjndjf kgdmdkfdf,d[dpfd fhkgjdh gj]dfk djdjjd fhugfd, djfhdf hdbfg jfhg.</p>
+										</div>
+										<div class="col-md-4 pb-1 pb-md-0 px-md-5">
+											<div class="text-dark pb-1">
+												<i class="fa fa-shield fa-5x"></i>
+											</div>
+											<h4  class="text-dark">HELP YOU CONTACT YOUR CUSTOMERS YOURSELF </h4>
+											<br>
+											<p class="text-secondary">sfhg bdjn jdfhghfu bdfjghdf jfdgjhdf gjjdh jhdfkgjhd dfhgjd hgmdfbiduf ,fdkmd ,dfmgdo. kfdmdf.dfjndjfk gdmdkfdf,d[dpfd fhkgjdhgj ]dfkdjdj jdfh ugfd, djfhdf hdbfg jfhg.</p>
+										</div>
+										<div class="col-md-4 pb-1 pb-md-0 px-md-5">
+											<div class="text-dark pb-1">
+												<i class="fa fa-shield fa-5x"></i>
+											</div>
+											<h4  class="text-dark">HELP YOU CONTACT YOUR CUSTOMERS YOURSELF </h4>
+											<br>
+											<p class="text-secondary">sfhg bdjn jdfhghfu bdfjghdf jfdgjh dfgjjdh jhdfkgjhd dfhgjdhg mdfbiduf ,fdkmd ,dfmgdo. kfdmdf.dfjndjfkgdmd kfdf,d[dpfd fhkgjdhgj]d fkdjdjjdf hugfd, djfhdf hdbfg jfhg.</p>
+										</div>
+									</div>
+								</div>
+								<div class="carousel-item">
+									<div class="row">
+										<div class="col-md-4 pb-1 pb-md-0 px-md-5">
+											<div class="text-dark pb-1">
+												<i class="fa fa-shield fa-5x"></i>
+											</div>
+											<h4  class="text-dark">HOT ITEMS AVAILABLE ONLY ON OUR WEBSITE </h4>
+											<br>
+											<p class="text-secondary">sfhg bdjn jdfhghfu bdfjghdf jfdgj hdfgjjdh jhdfkgjhd dfhgjdhgm dfbiduf ,fdkmd ,dfmgdo. kf dmdf.dfjn djfk gdmdkf df,d[dpfd fhkgjdhgj]dfk djdjj dfhugfd, djfhdf hdbfg jfhg.</p>
+										</div>
+										<div class="col-md-4 pb-1 pb-md-0 px-md-5">
+											<div class="text-dark pb-1">
+												<i class="fa fa-bolt fa-5x"></i>
+											</div>
+											<h4  class="text-dark">PARTICIPATE IN AUCTIONS</h4>
+											<br>
+											<p class="text-secondary">sfhg bdjn jdfhghfu bdfjghdf jfdgj hdfgjjdh jhdfkgjhd dfhgjdh gmdfbiduf ,fdkmd ,dfmgdo. kfdmd f.dfjndj fkgdmd kfdf,d[dpfd fhkgjdhgj]df kdjdjj dfhugfd, djfhdf hdbfg jfhg.</p>
+										</div>
+									
+										<div class="col-md-4 pb-1 pb-md-0 px-md-5">
+											<div class="text-dark pb-1">
+												<i class="fa fa-cog fa-5x"></i>
+											</div>
+											<h4  class="text-dark">SEARCH FOR THE ITEMS YOU DESIRE</h4>
+											<br>
+											<p class="text-secondary">sfhg bdjn jdfhghfu bdfjghdf jfd gjhdfgjjdh jhdfkgjhd dfhg jdhgmdf biduf ,fdkmd ,dfmgdo. kfdmdf. dfjndj fkgdmdkfdf ,d[dpfdfh kgjdhgj]dfk djdjjdf hugfd, djfhdf hdbfg jfhg.</p>
+										</div>
+									</div>
+								</div>
+								<div class="carousel-item">
+									<div class="row">
+										<div class="col-md-4 pb-1 pb-md-0 px-md-5">
+											<div class="text-dark pb-1">
+												<i class="fa fa-cog fa-5x"></i>
+											</div>
+											<h4  class="text-dark">CHECKOUT OUR LATEST UPDATES </h4>
+											<br>
+											<p class="text-secondary">sfhg bdjn jdfhghfu bdfjghdf jfdgj hdfgjjdh jhdfkgjhd dfhgjdhgm dfbiduf ,fdkmd ,dfmgdo. kfdmdf. dfjndjfk gdmdkfdf,d[dpfdfhkg jdhgj]dfkd jdjjdfhu gfd, djfhdf hdbfg jfhg.</p>
+										</div> 
+										<div class="col-md-4 pb-1 pb-md-0 px-md-5">
+											<div class="text-dark pb-1">
+												<i class="fa fa-cog fa-5x"></i>
+											</div>
+											<h4  class="text-dark">SEARCH FOR THE ITEMS YOU DESIRE</h4>
+											<br>
+											<p class="text-secondary">sfhg bdjn jdfhghfu bdfjghdf jfd gjhdfgjjdh jhdfkgjhd dfhgjdhgm dfbiduf ,fdkmd ,dfmgdo. kfdm df.dfjnd jfkgdmd kfdf,d[dpfd fhkgjdhgj] dfkdj djjdfh ugfd, djfhdf hdbfg jfhg.</p>
+										</div>
+										<div class="col-md-4 pb-1 pb-md-0 px-md-5">
+											<div class="text-dark pb-1">
+												<i class="fa fa-cog fa-5x"></i>
+											</div>
+											<h4  class="text-dark">CHECKOUT OUR LATEST UPDATES </h4>
+											<br>
+											<p class="text-secondary">sfhg bdjn jdfhghfu bdfjghdf jfdg jhdfgjjdh j hdfkgjhd df hgjdh gmdf biduf ,fdkmd ,dfmgdo. kf dmdf.dfjndj fkgdmd kfdf,d[dp fdfhkgjd hgj]dfkdjd jjdfh ugfd, djfhdf hdbfg jfhg.</p>
+										</div> 
+									</div>
+								</div>
+							</div>
+							<ol class="carousel-indicators">
+								<li data-target="#carouselServices" data-slide-to="0"  class="active"></li>
+								<li data-target="#carouselServices" data-slide-to="1"></li>
+								<li data-target="#carouselServices" data-slide-to="2"></li>
+								<li data-target="#carouselServices" data-slide-to="3"></li>
+							</ol>
+							<a href="#carouselServices" class="carousel-control-prev" role="button" data-slide="prev">
+								<span class="carousel-control-prev-icon"></span>
+								<span class="sr-only">previous</span>
+							</a>
+							<a href="#carouselServices" class="carousel-control-next" role="button" data-slide="next">
+								<span class="carousel-control-next-icon"></span>
+								<span class="sr-only">next</span>
+							</a>			
+									
+						</div>
+					</div>
+				</div>
+			</div>
+		</section>
+	<hr>
+	</main>
+	<br><br>
+	<br>
+	
+
+	
+	
+
+	<section id="contact">
+	<br>
+	<hr>
+	<br>
+    <div class="container text-white bg-dark p-4">
+      <div class="row">
+        <div class="col-6 col-md-8 col-lg-7">
+          <div class="row text-center">
+            <div class="col-sm-6 col-md-4 col-lg-4 col-12">
+              <ul class="list-unstyled">
+                <li class="btn-link"> <a>Link anchor</a> </li>
+                <li class="btn-link"> <a>Link anchor</a> </li>
+                <li class="btn-link"> <a>Link anchor</a> </li>
+                <li class="btn-link"> <a>Link anchor</a> </li>
+                <li class="btn-link"> <a>Link anchor</a> </li>
+              </ul>
+            </div>
+            <div class="col-sm-6 col-md-4 col-lg-4 col-12">
+              <ul class="list-unstyled">
+                <li class="btn-link"> <a>Link anchor</a> </li>
+                <li class="btn-link"> <a>Link anchor</a> </li>
+                <li class="btn-link"> <a>Link anchor</a> </li>
+                <li class="btn-link"> <a>Link anchor</a> </li>
+                <li class="btn-link"> <a>Link anchor</a> </li>
+              </ul>
+            </div>
+            <div class="col-sm-6 col-md-4 col-lg-4 col-12">
+              <ul class="list-unstyled">
+                <li class="btn-link"> <a>Link anchor</a> </li>
+                <li class="btn-link"> <a>Link anchor</a> </li>
+                <li class="btn-link"> <a>Link anchor</a> </li>
+                <li class="btn-link"> <a>Link anchor</a> </li>
+                <li class="btn-link"> <a>Link anchor</a> </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4 col-lg-5 col-6">
+          <address>
+            <strong>MyStoreFront, Inc.</strong><br>
+            Indian Treasure Link<br>
+            Quitman, WA, 99110-0219<br>
+            <abbr title="Phone">P:</abbr> (123) 456-7890
+          </address>
+          <address>
+            <strong>Full Name</strong><br>
+            <a href="mailto:#">first.last@example.com</a>
+          </address>
+        </div>
+      </div>
+    </div>
+	</section>
+    <footer class="text-center">
+      <div class="container">
+        <div class="row">
+          <div class="col-12">
+            <p>Copyright © MyWebsite. All rights reserved.</p>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+
+
+<!--tracking the ip adress and notifies an ip when this code is applied to front page-->
+		<?php echo $ip=getIP() ;?>
+
+
+
+
+
+
+
+
+
+
+
+
+
+	 echo @$up_cart = updatecart();
+
+} value="<?php echo $_SESSION['qty'];?>"
+
+
+
+
+
+.sub-txt{
+    background-color: orangered;
+    color: white;
+    box-sizing: border-box;
+    border-top: 10px solid #111;
+    position: fixed;
+    top: 260px;
+    right:45px;
+    text-align: center;
+    width: 100px;
+    -webkit-transition: width 0.4s ease-in-out;
+    transition: width 0.4s ease-in-out;
+  
+
+}
+.sub-txt:hover{
+    width: 250px;
+}
+.update{
+    height:40px;
+    width:200px;
+    background-color: #111;
+    color: white;
+    position: fixed;
+    top: 450px;
+    right: 40px;
+    box-sizing: none;
+    margin: 5px;
+    border: none;
+    -webkit-transition: width 0.4s ease-in-out;
+    transition: width 0.4s ease-in-out;
+}
+.continue{
+    height:40px;
+    width:200px;
+    background-color: #111;
+    color: white;
+    position: fixed;
+    top: 500px;
+    right: 40px;
+    box-sizing: none;
+    margin: 5px;
+    border: none;
+    -webkit-transition: width 0.4s ease-in-out;
+    transition: width 0.4s ease-in-out;
+
+}
+.c-out{
+    height:40px;
+    width:200px;
+    background-color: #111;
+    color: white;
+    position: fixed;
+    top:550px;
+    right: 40px;
+    box-sizing: none;
+    margin: 5px;
+    border: none;
+    -webkit-transition: width 0.4s ease-in-out;
+    transition: width 0.4s ease-in-out;
+
+}
+.update:hover{
+    box-shadow: 0 12px 16px 0 rgba(0,0,0,0.24), 0 17px 50px 0 rgba(0,0,0,0.19);
+    width: 300px;
+
+}
+.c-out:hover{
+    box-shadow: 0 12px 16px 0 rgba(0,0,0,0.24), 0 17px 50px 0 rgba(0,0,0,0.19);
+    width: 300px;
+
+}
+.continue:hover{
+    box-shadow: 0 12px 16px 0 rgba(0,0,0,0.24), 0 17px 50px 0 rgba(0,0,0,0.19);
+    width: 300px;
+
+}
+.sub-total{
+    background-color: orangered;
+    color: white;
+    box-sizing: border-box;
+    border-bottom: 10px solid #111;
+    position: fixed;
+    top: 300px;
+    right: 45px;
+    height:150px;
+    text-align: center;
+    padding-top:60px;
+    padding-right: 10px;
+    padding-left: 10px;
+    -webkit-transition: width 0.4s ease-in-out;
+    transition: width 0.4s ease-in-out;
+    width: 250px;
+}
+.sub-total:hover{
+    width: 350px;
+}
+
+	<?php
+include("functions/functions.php");
+?>
+
+
+
+<!--ad-->	
+	<div class="header">
+    <img src="pics/img0.jpg" class="img0" alt="Ad picture">
+    <div class="imgtxt">
+    <h1> bringing  The  market to your hands.<br>NegadRas</h1>
+    </div>
+    </div> 

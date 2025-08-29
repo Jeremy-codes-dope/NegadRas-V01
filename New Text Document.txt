@@ -1,0 +1,3 @@
+this project was a platform assignment given during class of short training in mekelle buisness campus 
+of web development and security. this was the version 00000001 of it.
+needs xampp local host

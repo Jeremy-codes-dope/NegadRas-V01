@@ -1,0 +1,450 @@
+body{
+    background-color: lavender;
+}
+
+
+.logo{
+    position: absolute;
+    top: 0;
+    right: 40px;
+    color: orangered;
+}
+.name{
+    color: orangered;
+}
+.name:hover{
+    font-size: 20px;
+    color: orangered;
+}
+
+ 
+p {
+    font-size: 25px;
+}
+
+.img0 {
+    width: 100%;
+    height:700px;
+}
+
+
+.imgtxt{
+    text-align: justify;
+    font-size: 80px;
+    font-family: MV Boli;
+    padding-left: 10px;
+    padding-top: 100px;
+    position: absolute;
+    top: 0px;
+    color: orangered;
+    background-color: orangered;
+    opacity: 0.85;
+    width: 15%;
+    height: 700px;
+
+    -webkit-transition: width 0.4s ease-in-out;
+    transition: width 0.4s ease-in-out;
+}
+.imgtxt:hover{
+     width: 100%;
+     opacity: 0.9;
+     text-align: center;
+     padding-top: 100px;
+     color: white;
+     font-size: 80px;
+}
+
+
+/*menu*/
+.bmenubtn {
+    background-color:orangered;
+    padding: 16px;
+    font-size: 16px;
+    border: none;
+    cursor: pointer;
+    position: fixed;
+    top: 25px;
+    right: 10px;
+    display: inline-block;
+    width: 50px;
+    height: 50px;
+    border-radius: 50px;
+}
+.bmenu {
+    position: relative;
+    display: inline-block;
+}
+.bmenu-content {
+    display: none;
+    background-color: rgb(44, 42, 42);
+    min-width: 160px;
+    position: fixed;
+    left: 850px;
+    top: 60px;
+
+    
+}
+.bmenu-content a {
+    color: black;
+    padding: 12px 16px;
+    text-decoration: none;
+    display: block;
+}
+.bmenu-content a:hover {background-color: orange}
+.bmenu:hover .bmenu-content {display: block}
+.bmenu:hover .bmenubtn {background-color:grey}
+
+.search-text-area {
+    width: 25%;
+    height: 45px;
+    box-sizing: border-box;
+    border: 2px solid #ccc;
+    border-radius: 4px;
+    font-size: 16px;
+    background-color: white;
+    background-image: url('pics/searchicon.png');
+    background-position: 10px 10px; 
+    background-repeat: no-repeat;
+    padding: 12px 20px 12px 40px;
+    -webkit-transition: width 0.4s ease-in-out;
+    transition: width 0.4s ease-in-out;
+    position: absolute;
+    top: 10px;
+    left: 350px;
+}
+
+.search-text-area:focus {
+    width: 30%;
+}
+.search {
+    width: 50px;
+    height: 46px;
+    background-color: white;
+    background-image: url("pics/searchicon.png");
+    position: absolute;
+    top: 10px;
+    left:340px;
+    box-sizing: border-box;
+    border: 1px solid gray;
+    color: white;
+    border-radius:5px;
+}
+
+
+
+
+/*sidenav style*/
+
+.sidenav {
+    height: 100%;
+    width: 200px;
+    position: fixed;
+    z-index: 1;
+    top: 0;
+    left: 0;
+    background-color: #111;
+    overflow-x: hidden;
+}
+
+
+/* Side navigation links */
+.sidenav a {
+    color: white;
+    padding: 16px;
+    text-decoration: none;
+    display: block;
+}
+
+/* Change color on hover */
+.sidenav a:hover {
+    background-color: #ddd;
+    color: black;
+}
+
+/* Styling the products and need to be fixed first */
+
+
+#product_box{
+    width: 900px;
+    height: auto;
+    text-align:left;
+    margin-left:30px;
+    margin-bottom:10px;
+    position: absolute;
+    left: 25px;
+    top: 50px;
+    align-items: center;
+    justify-items: center;
+    
+   
+    
+    
+   
+
+}
+#single_product {
+    float: left;
+    margin-left:15px;
+    margin-bottom: 20px;
+    padding: 10px;
+    box-sizing: border-box;
+    border-bottom: solid orangered;
+    
+    
+    
+    
+    
+
+}
+
+#single_product:hover{
+    box-shadow: 0 19px 38px rgba(85, 83, 83, 0.3), 0 15px 12px rgba(82, 79, 79, 0.22);
+
+}
+
+.add-cart {
+    float: left;
+    margin-left: 35px;
+    background-color: orangered; 
+    border: none;
+    color: white;
+    text-align: center;
+    text-decoration: none;
+    cursor: pointer;
+    -webkit-transition-duration: 0.4s; /* Safari */
+    transition-duration: 0.4s;
+    height: 50px;
+}
+.add-cart:hover {
+    box-shadow: 0 12px 16px 0 rgba(0,0,0,0.24), 0 17px 50px 0 rgba(0,0,0,0.19);
+}
+.details{
+    float: left;
+    cursor: pointer;
+    text-decoration:none;
+    
+}
+.details:hover{
+    color: #111;
+    
+}
+.m-content{
+    position: absolute;
+    top:100px;
+    left: 0;
+    
+}
+.crt{
+    position: absolute;
+    top: 20px;
+    right: 200px;
+    font-weight: 600;
+    color: whitesmoke;
+    text-decoration: none;
+}
+.crt:hover{
+    color: orangered;
+    text-decoration: none;
+}
+.desc{
+    text-align: right;
+    padding-left: 400px;
+}
+.gobk{
+    float: left;
+}
+.gobk:hover{
+    box-shadow:  0 12px 16px 0 rgba(0,0,0,0.24), 0 17px 50px 0 rgba(0,0,0,0.19);
+}
+.t-items{
+    box-sizing: border-box;
+    background-color: orangered;
+    color: black;
+    border-radius: 5px;
+    width: 25px;
+    border: solid  #111;
+    text-align: center;
+    -webkit-transition: height 0.4s ease-in-out;
+           transition: height 0.4s ease-in-out;
+    -webkit-transition: width 0.4s ease-in-out;
+           transition: width 0.4s ease-in-out;
+    
+
+}
+.t-items:hover{
+    box-sizing: border-box;
+    background-color: #111;
+    color: white;
+    border-radius: 5px;
+    width: 50px;
+    height: 50px;
+    border: solid  orangered;
+    text-align: center;
+
+}
+
+
+
+.sub-txt{
+    background-color: orangered;
+    color: white;
+    box-sizing: border-box;
+    border-top: 10px solid #111;
+    position: fixed;
+    top: 260px;
+    right:45px;
+    text-align: center;
+    width: 100px;
+    -webkit-transition: width 0.4s ease-in-out;
+    transition: width 0.4s ease-in-out;
+  
+
+}
+.sub-txt:hover{
+    width: 250px;
+}
+.update{
+    height:40px;
+    width:200px;
+    background-color: #111;
+    color: white;
+    position: fixed;
+    top: 450px;
+    right: 40px;
+    box-sizing: none;
+    margin: 5px;
+    border: none;
+    -webkit-transition: width 0.4s ease-in-out;
+    transition: width 0.4s ease-in-out;
+}
+.continue{
+    height:40px;
+    width:200px;
+    background-color: #111;
+    color: white;
+    position: fixed;
+    top: 500px;
+    right: 40px;
+    box-sizing: none;
+    margin: 5px;
+    border: none;
+    -webkit-transition: width 0.4s ease-in-out;
+    transition: width 0.4s ease-in-out;
+
+}
+.c-out{
+    height:40px;
+    width:200px;
+    background-color: #111;
+    color: white;
+    position: fixed;
+    top:550px;
+    right: 40px;
+    box-sizing: none;
+    text-decoration: none;
+    text-align: center;
+    margin: 5px;
+    border: none;
+    -webkit-transition: width 0.4s ease-in-out;
+    transition: width 0.4s ease-in-out;
+
+}
+.update:hover{
+    box-shadow: 0 12px 16px 0 rgba(0,0,0,0.24), 0 17px 50px 0 rgba(0,0,0,0.19);
+    width: 300px;
+
+}
+.c-out:hover{
+    text-decoration: none;
+    box-shadow: 0 12px 16px 0 rgba(0,0,0,0.24), 0 17px 50px 0 rgba(0,0,0,0.19);
+    width: 300px;
+
+}
+.continue:hover{
+    box-shadow: 0 12px 16px 0 rgba(0,0,0,0.24), 0 17px 50px 0 rgba(0,0,0,0.19);
+    width: 300px;
+
+}
+.sub-total{
+    background-color: orangered;
+    color: white;
+    box-sizing: border-box;
+    border-bottom: 10px solid #111;
+    position: fixed;
+    top: 300px;
+    right: 45px;
+    height:150px;
+    text-align: center;
+    padding-top:60px;
+    padding-right: 10px;
+    padding-left: 10px;
+    -webkit-transition: width 0.4s ease-in-out;
+    transition: width 0.4s ease-in-out;
+    width: 250px;
+}
+.sub-total:hover{
+    width: 350px;
+}
+.qty{
+    width: 50px;
+    border-bottom: solid #111;
+    border-radius: 5px;
+    -webkit-transition: width 0.4s ease-in-out;
+    transition: width 0.4s ease-in-out;
+    border: solid grey;
+
+}
+.qty:focus{
+    width: 80px;
+    
+    border: solid #111;
+}
+
+
+.login{
+    box-sizing: border-box;
+    background-color: orangered;
+    color: #111;
+    position: absolute;
+    top: 30px;
+    right: 300px;
+    text-decoration: none;
+    width: 80px;
+    height: 30px;
+   text-align: center;
+   
+    
+    -webkit-transition: height 0.4s ease-in-out;
+    transition: height 0.4s ease-in-out;
+
+   
+}
+.login:hover{
+    height: 60px;
+    text-decoration: none;
+    color: #111;
+}
+
+.logout{
+    box-sizing: border-box;
+    background-color: orangered;
+    color: #111;
+    position: absolute;
+    top: 30px;
+    right: 300px;
+    text-decoration: none;
+    width: 80px;
+    height: 30px;
+   text-align: center;
+   
+    
+    -webkit-transition: height 0.4s ease-in-out;
+    transition: height 0.4s ease-in-out;
+
+   
+}
+.logout:hover{
+    height: 60px;
+    text-decoration: none;
+    color: #111;
+}
